@@ -1,0 +1,32 @@
+[
+  {
+    "id": "3cec4718-c935-433e-80d4-1ccd98fced69",
+    "todo": "connecting with backend using node",
+    "isCompleted": true
+  },
+  {
+    "id": "b7bf576b-ac05-4067-a3f6-b2960258c115",
+    "todo": "storing the data in json file",
+    "isCompleted": true
+  },
+  {
+    "id": "4a474f3f-a0e2-4b2d-86e0-8da8b145089c",
+    "todo": "connecting with database - sql lite ",
+    "isCompleted": true
+  },
+  {
+    "id": "0b17eafa-cd4a-490a-8333-a99caaa18b36",
+    "todo": "dhygoeiprgz",
+    "isCompleted": true
+  },
+  {
+    "id": "bd1c5885-326c-4d5e-87ef-81311d1d3ea6",
+    "todo": "ewjrjpoerhrs",
+    "isCompleted": false
+  },
+  {
+    "id": "fdea3af8-7232-44a0-8b11-ef6b87df01e2",
+    "todo": "creating frontend uhrhsa",
+    "isCompleted": false
+  }
+]
